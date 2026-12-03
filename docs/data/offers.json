@@ -1,9 +1,9 @@
 {
  "meta": {
-  "run_at": "2026-12-01T23:20+00:00",
+  "run_at": "2026-12-03T04:29+00:00",
   "run_type": "passage automatique — scoring IA (coarse en lot + fin sur les tops)",
   "examined": 304,
-  "new": 297,
+  "new": 296,
   "kept": 28,
   "humans": 4,
   "rejected": 3,
@@ -20,11 +20,11 @@
    "Source muette/cassée : WorkingCouples.com (404 Client Error: Not Found for url: https://workingcouples.com/job-openings)",
    "Scoring coarse en échec (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages) — repli heuristique",
    "Passe fine en échec sur « Domaine viticole, site oenotouristique comprenant  » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)",
+   "Passe fine en échec sur « Couple de gardiens Côte d'Or » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)",
    "Passe fine en échec sur « Couple de gardiens Yvelines » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)",
    "Passe fine en échec sur « Couple de gardiens Vernouillet (78) » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)",
    "Passe fine en échec sur « Couple de gardiens Sud de la France » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)",
-   "Passe fine en échec sur « Couple de gardiens Marseille (13) » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)",
-   "Passe fine en échec sur « Poste de gardiens, idéal pour couple // Possibilit » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)"
+   "Passe fine en échec sur « Couple de gardiens Marseille (13) » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)"
   ],
   "consignes": [],
   "feedback_total": 0,
@@ -32,15 +32,15 @@
   "sources_sante": {
    "madameestservie": "ok",
    "morganmallet": "ok",
-   "laplandstaff": "179 échecs",
-   "skijobs_couk": "282 échecs",
+   "laplandstaff": "180 échecs",
+   "skijobs_couk": "283 échecs",
    "francegardiennage": "ok",
-   "gestioncamping": "282 échecs",
-   "mailbox": "280 échecs",
-   "stararctic": "280 échecs",
-   "hunterchalets": "280 échecs",
-   "skiworld": "276 échecs",
-   "workingcouples": "280 échecs"
+   "gestioncamping": "283 échecs",
+   "mailbox": "281 échecs",
+   "stararctic": "281 échecs",
+   "hunterchalets": "281 échecs",
+   "skiworld": "277 échecs",
+   "workingcouples": "281 échecs"
   }
  },
  "offers": [
@@ -68,30 +68,6 @@
    "why": "Score provisoire sur le titre seul — la passe fine (modèle fort) détaillera au prochain passage.",
    "bars": {},
    "nouveau": "2026-11-17"
-  },
-  {
-   "title": "Offre d’emploi de couple de gardiens à Saint-Nom-La Bretèche, France",
-   "url": "https://www.personneldemaison.agency/offres-d-emplois/offre-emploi-couple-gardiens-hf-saint-nom-la-breteche-france/",
-   "src": "morganmallet",
-   "emitter": "Morgan & Mallet — board France",
-   "geo": "fr",
-   "id": "9ca71f3fa2f90fc9",
-   "score": 66,
-   "provisoire": true,
-   "tier": "flow",
-   "cat": [
-    "planque",
-    "couple"
-   ],
-   "canal": "Board",
-   "verif": {
-    "lvl": "listed",
-    "txt": "◌ listée — trouvée au passage automatique, page non ouverte"
-   },
-   "badges": [],
-   "why": "Score provisoire sur le titre seul — la passe fine (modèle fort) détaillera au prochain passage.",
-   "bars": {},
-   "nouveau": "2026-11-11"
   },
   {
    "title": "Offre d’emploi de couple de gardiens à Knokke Le Zoute, Belgique",
@@ -284,6 +260,30 @@
    "why": "Score provisoire sur le titre seul — la passe fine (modèle fort) détaillera au prochain passage.",
    "bars": {},
    "nouveau": "2026-12-01"
+  },
+  {
+   "title": "Couple de gardiens Côte d'Or",
+   "url": "https://www.madameestservie.net/offre-d-emploi-couple-de-gardiens-cote-d-or-5066.htm?p=0",
+   "src": "madameestservie",
+   "emitter": "Madame est Servie — couples de gardiens",
+   "geo": "fr",
+   "id": "acd0991c6f5b9e30",
+   "score": 66,
+   "provisoire": true,
+   "tier": "flow",
+   "cat": [
+    "planque",
+    "couple"
+   ],
+   "canal": "Board",
+   "verif": {
+    "lvl": "listed",
+    "txt": "◌ listée — trouvée au passage automatique, page non ouverte"
+   },
+   "badges": [],
+   "why": "Score provisoire sur le titre seul — la passe fine (modèle fort) détaillera au prochain passage.",
+   "bars": {},
+   "nouveau": "2026-12-03"
   },
   {
    "title": "Couple d'employés de maison Cannes (06)",
