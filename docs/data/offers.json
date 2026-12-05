@@ -1,6 +1,6 @@
 {
  "meta": {
-  "run_at": "2026-12-05T13:56+00:00",
+  "run_at": "2026-12-05T22:05+00:00",
   "run_type": "passage automatique — scoring heuristique (clé API absente — scores provisoires)",
   "examined": 304,
   "new": 0,
@@ -25,15 +25,15 @@
   "sources_sante": {
    "madameestservie": "ok",
    "morganmallet": "ok",
-   "laplandstaff": "183 échecs",
-   "skijobs_couk": "286 échecs",
+   "laplandstaff": "184 échecs",
+   "skijobs_couk": "287 échecs",
    "francegardiennage": "ok",
-   "gestioncamping": "286 échecs",
-   "mailbox": "284 échecs",
-   "stararctic": "284 échecs",
-   "hunterchalets": "284 échecs",
-   "skiworld": "280 échecs",
-   "workingcouples": "284 échecs"
+   "gestioncamping": "287 échecs",
+   "mailbox": "285 échecs",
+   "stararctic": "285 échecs",
+   "hunterchalets": "285 échecs",
+   "skiworld": "281 échecs",
+   "workingcouples": "285 échecs"
   }
  },
  "offers": [
