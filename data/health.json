@@ -1,56 +1,56 @@
 {
  "madameestservie": {
   "fails": 0,
-  "last_ok": "2026-12-05T22:05+00:00",
+  "last_ok": "2026-12-06T14:05+00:00",
   "last_count": 299
  },
  "morganmallet": {
   "fails": 0,
-  "last_ok": "2026-12-05T22:05+00:00",
+  "last_ok": "2026-12-06T14:05+00:00",
   "last_count": 2
  },
  "laplandstaff": {
-  "fails": 184,
-  "last_ok": "2026-12-05T22:05+00:00",
+  "fails": 185,
+  "last_ok": "2026-12-06T14:05+00:00",
   "last_count": 0
  },
  "skijobs_couk": {
-  "fails": 287,
-  "last_ok": "2026-12-05T22:05+00:00",
+  "fails": 288,
+  "last_ok": "2026-12-06T14:05+00:00",
   "last_count": 0
  },
  "francegardiennage": {
   "fails": 0,
-  "last_ok": "2026-12-05T22:05+00:00",
+  "last_ok": "2026-12-06T14:05+00:00",
   "last_count": 3
  },
  "gestioncamping": {
-  "fails": 287,
-  "last_ok": "2026-12-05T22:05+00:00",
+  "fails": 288,
+  "last_ok": "2026-12-06T14:05+00:00",
   "last_count": 0
  },
  "mailbox": {
-  "fails": 285,
+  "fails": 286,
   "last_err": "secrets MAIL_USER / MAIL_APP_PASSWORD absents"
  },
  "stararctic": {
-  "fails": 285,
-  "last_ok": "2026-12-05T22:05+00:00",
+  "fails": 286,
+  "last_ok": "2026-12-06T14:05+00:00",
   "last_count": 0
  },
  "hunterchalets": {
-  "fails": 285,
+  "fails": 286,
   "last_ok": "2026-08-26T16:11+00:00",
   "last_count": 0,
   "last_err": "403 Client Error: Forbidden for url: https://hunterchalets.com/ski-season-jobs/"
  },
  "skiworld": {
-  "fails": 281,
-  "last_ok": "2026-12-05T22:05+00:00",
+  "fails": 282,
+  "last_ok": "2026-12-06T14:05+00:00",
   "last_count": 0
  },
  "workingcouples": {
-  "fails": 285,
+  "fails": 286,
   "last_err": "404 Client Error: Not Found for url: https://workingcouples.com/job-openings"
  }
 }
