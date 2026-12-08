@@ -1,9 +1,9 @@
 {
  "meta": {
-  "run_at": "2026-12-07T16:31+00:00",
+  "run_at": "2026-12-08T16:06+00:00",
   "run_type": "passage automatique — scoring IA (coarse en lot + fin sur les tops)",
   "examined": 302,
-  "new": 288,
+  "new": 1,
   "kept": 27,
   "humans": 4,
   "rejected": 3,
@@ -19,28 +19,23 @@
    "Source muette/cassée : Skiworld recruitment (0 résultat)",
    "Source muette/cassée : WorkingCouples.com (404 Client Error: Not Found for url: https://workingcouples.com/job-openings)",
    "Scoring coarse en échec (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages) — repli heuristique",
-   "Passe fine en échec sur « Domaine viticole, site oenotouristique comprenant  » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)",
-   "Passe fine en échec sur « Couple de gardiens Poissy (78) » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)",
-   "Passe fine en échec sur « Couple de gardiens Côte d'Or » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)",
-   "Passe fine en échec sur « Couple de gardiens Yvelines » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)",
-   "Passe fine en échec sur « Couple de gardiens Vernouillet (78) » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)",
-   "Passe fine en échec sur « Couple de gardiens Sud de la France » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)"
+   "Passe fine en échec sur « Couple de gardiens Côte d'Or » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)"
   ],
   "consignes": [],
   "feedback_total": 0,
   "exclus_invisibles": 0,
   "sources_sante": {
    "madameestservie": "ok",
-   "morganmallet": "1 échecs",
-   "laplandstaff": "187 échecs",
-   "skijobs_couk": "290 échecs",
+   "morganmallet": "2 échecs",
+   "laplandstaff": "188 échecs",
+   "skijobs_couk": "291 échecs",
    "francegardiennage": "ok",
-   "gestioncamping": "290 échecs",
-   "mailbox": "288 échecs",
-   "stararctic": "288 échecs",
-   "hunterchalets": "288 échecs",
-   "skiworld": "284 échecs",
-   "workingcouples": "288 échecs"
+   "gestioncamping": "291 échecs",
+   "mailbox": "289 échecs",
+   "stararctic": "289 échecs",
+   "hunterchalets": "289 échecs",
+   "skiworld": "285 échecs",
+   "workingcouples": "289 échecs"
   }
  },
  "offers": [
