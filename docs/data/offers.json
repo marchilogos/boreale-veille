@@ -1,16 +1,17 @@
 {
  "meta": {
-  "run_at": "2026-12-09T18:35+00:00",
+  "run_at": "2026-12-10T20:27+00:00",
   "run_type": "passage automatique — scoring IA (coarse en lot + fin sur les tops)",
   "examined": 302,
-  "new": 4,
-  "kept": 19,
+  "new": 10,
+  "kept": 22,
   "humans": 4,
   "rejected": 3,
   "calibrage": "v4",
   "alerts": [
    "Supabase illisible (HTTPSConnectionPool(host='bljvehfncafnqrzetjyb.supabase.co', port=443): Max retr)",
    "Source muette/cassée : Boîte mail d'alertes (Indeed FR/CH, Jooble, leboncoin, EURES, jobs.ch…) (secrets MAIL_USER / MAIL_APP_PASSWORD absents)",
+   "Source muette/cassée : Morgan & Mallet — board France (0 résultat)",
    "Source muette/cassée : Lapland Hotels & Safaris (ATS Talentadore) (0 résultat)",
    "Source muette/cassée : Ski-Jobs.co.uk (0 résultat)",
    "Source muette/cassée : Gestion-Camping — gardiens (0 résultat)",
@@ -19,26 +20,28 @@
    "Source muette/cassée : Skiworld recruitment (0 résultat)",
    "Source muette/cassée : WorkingCouples.com (404 Client Error: Not Found for url: https://workingcouples.com/job-openings)",
    "Scoring coarse en échec (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages) — repli heuristique",
+   "Passe fine en échec sur « Couple de gardiens Marseille (13) » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)",
+   "Passe fine en échec sur « Couple de gardiens Marseille (13) » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)",
    "Passe fine en échec sur « Couple de gardiens Yvelines » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)",
    "Passe fine en échec sur « Couple de gardiens Côte d'Or » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)",
-   "Passe fine en échec sur « Poste de gardiens, idéal pour couple // Possibilit » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)",
-   "Passe fine en échec sur « Couple d'employés de maison Calvados » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)"
+   "Passe fine en échec sur « Couple de gardiens Sud de la France » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)",
+   "Passe fine en échec sur « Couple de régisseurs Alpilles » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)"
   ],
   "consignes": [],
   "feedback_total": 0,
   "exclus_invisibles": 0,
   "sources_sante": {
    "madameestservie": "ok",
-   "morganmallet": "3 échecs",
-   "laplandstaff": "189 échecs",
-   "skijobs_couk": "292 échecs",
+   "morganmallet": "4 échecs",
+   "laplandstaff": "190 échecs",
+   "skijobs_couk": "293 échecs",
    "francegardiennage": "ok",
-   "gestioncamping": "292 échecs",
-   "mailbox": "290 échecs",
-   "stararctic": "290 échecs",
-   "hunterchalets": "290 échecs",
-   "skiworld": "286 échecs",
-   "workingcouples": "290 échecs"
+   "gestioncamping": "293 échecs",
+   "mailbox": "291 échecs",
+   "stararctic": "291 échecs",
+   "hunterchalets": "291 échecs",
+   "skiworld": "287 échecs",
+   "workingcouples": "291 échecs"
   }
  },
  "offers": [
@@ -442,6 +445,75 @@
    "why": "Score provisoire sur le titre seul — la passe fine (modèle fort) détaillera au prochain passage.",
    "bars": {},
    "nouveau": "2026-12-07"
+  },
+  {
+   "title": "Couple de régisseurs Alpilles",
+   "url": "https://www.madameestservie.net/offre-d-emploi-couple-de-regisseurs-alpilles-5049.htm?p=5",
+   "src": "madameestservie",
+   "emitter": "Madame est Servie — couples de gardiens",
+   "geo": "fr",
+   "id": "d1c1e7e1665fdd03",
+   "score": 54,
+   "provisoire": true,
+   "tier": "flow",
+   "cat": [
+    "couple"
+   ],
+   "canal": "Board",
+   "verif": {
+    "lvl": "listed",
+    "txt": "◌ listée — trouvée au passage automatique, page non ouverte"
+   },
+   "badges": [],
+   "why": "Score provisoire sur le titre seul — la passe fine (modèle fort) détaillera au prochain passage.",
+   "bars": {},
+   "nouveau": "2026-12-10"
+  },
+  {
+   "title": "Couple d'employés de maison Lyon (69)",
+   "url": "https://www.madameestservie.net/offre-d-emploi-couple-d-employes-de-maison-lyon-69-5029.htm?p=6",
+   "src": "madameestservie",
+   "emitter": "Madame est Servie — couples de gardiens",
+   "geo": "fr",
+   "id": "9474947e22e0c40d",
+   "score": 54,
+   "provisoire": true,
+   "tier": "flow",
+   "cat": [
+    "couple"
+   ],
+   "canal": "Board",
+   "verif": {
+    "lvl": "listed",
+    "txt": "◌ listée — trouvée au passage automatique, page non ouverte"
+   },
+   "badges": [],
+   "why": "Score provisoire sur le titre seul — la passe fine (modèle fort) détaillera au prochain passage.",
+   "bars": {},
+   "nouveau": "2026-12-10"
+  },
+  {
+   "title": "Domestic couple Arcachon bay",
+   "url": "https://www.madameestservie.net/offre-d-emploi-domestic-couple-arcachon-bay-5025.htm?p=10",
+   "src": "madameestservie",
+   "emitter": "Madame est Servie — couples de gardiens",
+   "geo": "fr",
+   "id": "f4a217bb9f0d3b81",
+   "score": 54,
+   "provisoire": true,
+   "tier": "flow",
+   "cat": [
+    "couple"
+   ],
+   "canal": "Board",
+   "verif": {
+    "lvl": "listed",
+    "txt": "◌ listée — trouvée au passage automatique, page non ouverte"
+   },
+   "badges": [],
+   "why": "Score provisoire sur le titre seul — la passe fine (modèle fort) détaillera au prochain passage.",
+   "bars": {},
+   "nouveau": "2026-12-10"
   },
   {
    "title": "Offre d’emploi de cuisinier(ère) / employé(e) de maison (H/F) à Dubaï, Emirats-Arabes-Unis",
