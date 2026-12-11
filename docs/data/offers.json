@@ -1,9 +1,9 @@
 {
  "meta": {
-  "run_at": "2026-12-10T20:27+00:00",
+  "run_at": "2026-12-11T21:36+00:00",
   "run_type": "passage automatique — scoring IA (coarse en lot + fin sur les tops)",
-  "examined": 302,
-  "new": 10,
+  "examined": 303,
+  "new": 1,
   "kept": 22,
   "humans": 4,
   "rejected": 3,
@@ -11,7 +11,6 @@
   "alerts": [
    "Supabase illisible (HTTPSConnectionPool(host='bljvehfncafnqrzetjyb.supabase.co', port=443): Max retr)",
    "Source muette/cassée : Boîte mail d'alertes (Indeed FR/CH, Jooble, leboncoin, EURES, jobs.ch…) (secrets MAIL_USER / MAIL_APP_PASSWORD absents)",
-   "Source muette/cassée : Morgan & Mallet — board France (0 résultat)",
    "Source muette/cassée : Lapland Hotels & Safaris (ATS Talentadore) (0 résultat)",
    "Source muette/cassée : Ski-Jobs.co.uk (0 résultat)",
    "Source muette/cassée : Gestion-Camping — gardiens (0 résultat)",
@@ -20,28 +19,23 @@
    "Source muette/cassée : Skiworld recruitment (0 résultat)",
    "Source muette/cassée : WorkingCouples.com (404 Client Error: Not Found for url: https://workingcouples.com/job-openings)",
    "Scoring coarse en échec (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages) — repli heuristique",
-   "Passe fine en échec sur « Couple de gardiens Marseille (13) » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)",
-   "Passe fine en échec sur « Couple de gardiens Marseille (13) » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)",
-   "Passe fine en échec sur « Couple de gardiens Yvelines » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)",
-   "Passe fine en échec sur « Couple de gardiens Côte d'Or » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)",
-   "Passe fine en échec sur « Couple de gardiens Sud de la France » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)",
-   "Passe fine en échec sur « Couple de régisseurs Alpilles » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)"
+   "Passe fine en échec sur « Offre d’emploi de couple de gardiens (H/F) à Poiti » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)"
   ],
   "consignes": [],
   "feedback_total": 0,
   "exclus_invisibles": 0,
   "sources_sante": {
    "madameestservie": "ok",
-   "morganmallet": "4 échecs",
-   "laplandstaff": "190 échecs",
-   "skijobs_couk": "293 échecs",
+   "morganmallet": "ok",
+   "laplandstaff": "191 échecs",
+   "skijobs_couk": "294 échecs",
    "francegardiennage": "ok",
-   "gestioncamping": "293 échecs",
-   "mailbox": "291 échecs",
-   "stararctic": "291 échecs",
-   "hunterchalets": "291 échecs",
-   "skiworld": "287 échecs",
-   "workingcouples": "291 échecs"
+   "gestioncamping": "294 échecs",
+   "mailbox": "292 échecs",
+   "stararctic": "292 échecs",
+   "hunterchalets": "292 échecs",
+   "skiworld": "288 échecs",
+   "workingcouples": "292 échecs"
   }
  },
  "offers": [
