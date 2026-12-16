@@ -1,9 +1,9 @@
 {
  "meta": {
-  "run_at": "2026-12-16T00:50+00:00",
-  "run_type": "passage automatique — scoring IA (coarse en lot + fin sur les tops)",
+  "run_at": "2026-12-16T15:43+00:00",
+  "run_type": "passage automatique — scoring heuristique (clé API absente — scores provisoires)",
   "examined": 303,
-  "new": 288,
+  "new": 0,
   "kept": 25,
   "humans": 4,
   "rejected": 3,
@@ -17,14 +17,7 @@
    "Source muette/cassée : Star Arctic Hotel Saariselkä (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
    "Source muette/cassée : Hunter Chalets Morzine (403 Client Error: Forbidden for url: https://hunterchalets.com/ski-season-jobs/)",
    "Source muette/cassée : Skiworld recruitment (0 résultat)",
-   "Source muette/cassée : WorkingCouples.com (404 Client Error: Not Found for url: https://workingcouples.com/job-openings)",
-   "Scoring coarse en échec (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages) — repli heuristique",
-   "Passe fine en échec sur « Domaine viticole, site oenotouristique comprenant  » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)",
-   "Passe fine en échec sur « Couple de gardiens Béziers (34) » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)",
-   "Passe fine en échec sur « Couple de gardiens Bornel (60) » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)",
-   "Passe fine en échec sur « Couple de gardiens Poissy (78) » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)",
-   "Passe fine en échec sur « Couple de gardiens Yvelines » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)",
-   "Passe fine en échec sur « Couple de gardiens Vernouillet (78) » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)"
+   "Source muette/cassée : WorkingCouples.com (404 Client Error: Not Found for url: https://workingcouples.com/job-openings)"
   ],
   "consignes": [],
   "feedback_total": 0,
@@ -32,15 +25,15 @@
   "sources_sante": {
    "madameestservie": "ok",
    "morganmallet": "ok",
-   "laplandstaff": "195 échecs",
-   "skijobs_couk": "298 échecs",
+   "laplandstaff": "196 échecs",
+   "skijobs_couk": "299 échecs",
    "francegardiennage": "ok",
-   "gestioncamping": "298 échecs",
-   "mailbox": "296 échecs",
-   "stararctic": "296 échecs",
-   "hunterchalets": "296 échecs",
-   "skiworld": "292 échecs",
-   "workingcouples": "296 échecs"
+   "gestioncamping": "299 échecs",
+   "mailbox": "297 échecs",
+   "stararctic": "297 échecs",
+   "hunterchalets": "297 échecs",
+   "skiworld": "293 échecs",
+   "workingcouples": "297 échecs"
   }
  },
  "offers": [
