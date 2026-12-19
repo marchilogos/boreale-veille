@@ -1,9 +1,9 @@
 {
  "meta": {
-  "run_at": "2026-12-18T19:23+00:00",
+  "run_at": "2026-12-19T10:24+00:00",
   "run_type": "passage automatique — scoring IA (coarse en lot + fin sur les tops)",
   "examined": 304,
-  "new": 1,
+  "new": 2,
   "kept": 25,
   "humans": 4,
   "rejected": 3,
@@ -19,7 +19,8 @@
    "Source muette/cassée : Skiworld recruitment (0 résultat)",
    "Source muette/cassée : WorkingCouples.com (404 Client Error: Not Found for url: https://workingcouples.com/job-openings)",
    "Scoring coarse en échec (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages) — repli heuristique",
-   "Passe fine en échec sur « Offre d’emploi de couple de gardiens (H/F) à Fonta » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)"
+   "Passe fine en échec sur « Couple de gardiens Ramatuelle & Courchevel » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)",
+   "Passe fine en échec sur « Domestic couple Arcachon bay » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)"
   ],
   "consignes": [],
   "feedback_total": 0,
@@ -27,15 +28,15 @@
   "sources_sante": {
    "madameestservie": "ok",
    "morganmallet": "ok",
-   "laplandstaff": "200 échecs",
-   "skijobs_couk": "303 échecs",
+   "laplandstaff": "201 échecs",
+   "skijobs_couk": "304 échecs",
    "francegardiennage": "ok",
-   "gestioncamping": "303 échecs",
-   "mailbox": "301 échecs",
-   "stararctic": "301 échecs",
-   "hunterchalets": "301 échecs",
-   "skiworld": "297 échecs",
-   "workingcouples": "301 échecs"
+   "gestioncamping": "304 échecs",
+   "mailbox": "302 échecs",
+   "stararctic": "302 échecs",
+   "hunterchalets": "302 échecs",
+   "skiworld": "298 échecs",
+   "workingcouples": "302 échecs"
   }
  },
  "offers": [
