@@ -1,9 +1,9 @@
 {
  "meta": {
-  "run_at": "2026-12-21T12:29+00:00",
-  "run_type": "passage automatique — scoring IA (coarse en lot + fin sur les tops)",
-  "examined": 302,
-  "new": 9,
+  "run_at": "2026-12-21T22:18+00:00",
+  "run_type": "passage automatique — scoring heuristique (clé API absente — scores provisoires)",
+  "examined": 304,
+  "new": 0,
   "kept": 25,
   "humans": 4,
   "rejected": 3,
@@ -14,33 +14,26 @@
    "Source muette/cassée : Lapland Hotels & Safaris (ATS Talentadore) (0 résultat)",
    "Source muette/cassée : Ski-Jobs.co.uk (0 résultat)",
    "Source muette/cassée : Gestion-Camping — gardiens (0 résultat)",
-   "Source muette/cassée : Star Arctic Hotel Saariselkä (0 résultat)",
+   "Source muette/cassée : Star Arctic Hotel Saariselkä (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
    "Source muette/cassée : Hunter Chalets Morzine (403 Client Error: Forbidden for url: https://hunterchalets.com/ski-season-jobs/)",
    "Source muette/cassée : Skiworld recruitment (0 résultat)",
-   "Source muette/cassée : WorkingCouples.com (404 Client Error: Not Found for url: https://workingcouples.com/job-openings)",
-   "Scoring coarse en échec (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages) — repli heuristique",
-   "Passe fine en échec sur « Couple de gardiens Côte d'Or » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)",
-   "Passe fine en échec sur « Couple de gardiens wallonne, Belgique » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)",
-   "Passe fine en échec sur « Couple de gardiens Sud de la France » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)",
-   "Passe fine en échec sur « Couple de gardiens Marseille (13) » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)",
-   "Passe fine en échec sur « Couple de gardiens Marseille (13) » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)",
-   "Passe fine en échec sur « Pour un couple de particuliers avec 2 enfants de 9 » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)"
+   "Source muette/cassée : WorkingCouples.com (404 Client Error: Not Found for url: https://workingcouples.com/job-openings)"
   ],
   "consignes": [],
   "feedback_total": 0,
   "exclus_invisibles": 0,
   "sources_sante": {
    "madameestservie": "ok",
-   "morganmallet": "1 échecs",
-   "laplandstaff": "205 échecs",
-   "skijobs_couk": "308 échecs",
+   "morganmallet": "ok",
+   "laplandstaff": "206 échecs",
+   "skijobs_couk": "309 échecs",
    "francegardiennage": "ok",
-   "gestioncamping": "308 échecs",
-   "mailbox": "306 échecs",
-   "stararctic": "306 échecs",
-   "hunterchalets": "306 échecs",
-   "skiworld": "302 échecs",
-   "workingcouples": "306 échecs"
+   "gestioncamping": "309 échecs",
+   "mailbox": "307 échecs",
+   "stararctic": "307 échecs",
+   "hunterchalets": "307 échecs",
+   "skiworld": "303 échecs",
+   "workingcouples": "307 échecs"
   }
  },
  "offers": [
