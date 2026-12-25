@@ -1,10 +1,10 @@
 {
  "meta": {
-  "run_at": "2026-12-24T20:23+00:00",
+  "run_at": "2026-12-25T11:52+00:00",
   "run_type": "passage automatique — scoring heuristique (clé API absente — scores provisoires)",
-  "examined": 303,
+  "examined": 302,
   "new": 0,
-  "kept": 25,
+  "kept": 24,
   "humans": 4,
   "rejected": 3,
   "calibrage": "v4",
@@ -14,7 +14,7 @@
    "Source muette/cassée : Lapland Hotels & Safaris (ATS Talentadore) (0 résultat)",
    "Source muette/cassée : Ski-Jobs.co.uk (0 résultat)",
    "Source muette/cassée : Gestion-Camping — gardiens (0 résultat)",
-   "Source muette/cassée : Star Arctic Hotel Saariselkä (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
+   "Source muette/cassée : Star Arctic Hotel Saariselkä (0 résultat)",
    "Source muette/cassée : Hunter Chalets Morzine (403 Client Error: Forbidden for url: https://hunterchalets.com/ski-season-jobs/)",
    "Source muette/cassée : Skiworld recruitment (0 résultat)",
    "Source muette/cassée : WorkingCouples.com (404 Client Error: Not Found for url: https://workingcouples.com/job-openings)"
@@ -24,16 +24,16 @@
   "exclus_invisibles": 0,
   "sources_sante": {
    "madameestservie": "ok",
-   "morganmallet": "ok",
-   "laplandstaff": "212 échecs",
-   "skijobs_couk": "315 échecs",
+   "morganmallet": "1 échecs",
+   "laplandstaff": "213 échecs",
+   "skijobs_couk": "316 échecs",
    "francegardiennage": "ok",
-   "gestioncamping": "315 échecs",
-   "mailbox": "313 échecs",
-   "stararctic": "313 échecs",
-   "hunterchalets": "313 échecs",
-   "skiworld": "309 échecs",
-   "workingcouples": "313 échecs"
+   "gestioncamping": "316 échecs",
+   "mailbox": "314 échecs",
+   "stararctic": "314 échecs",
+   "hunterchalets": "314 échecs",
+   "skiworld": "310 échecs",
+   "workingcouples": "314 échecs"
   }
  },
  "offers": [
@@ -61,30 +61,6 @@
    "why": "Score provisoire sur le titre seul — la passe fine (modèle fort) détaillera au prochain passage.",
    "bars": {},
    "nouveau": "2026-12-12"
-  },
-  {
-   "title": "Couple de gardiens Côte d'Or",
-   "url": "https://www.madameestservie.net/offre-d-emploi-couple-de-gardiens-cote-d-or-5066.htm?p=0",
-   "src": "madameestservie",
-   "emitter": "Madame est Servie — couples de gardiens",
-   "geo": "fr",
-   "id": "acd0991c6f5b9e30",
-   "score": 66,
-   "provisoire": true,
-   "tier": "flow",
-   "cat": [
-    "planque",
-    "couple"
-   ],
-   "canal": "Board",
-   "verif": {
-    "lvl": "listed",
-    "txt": "◌ listée — trouvée au passage automatique, page non ouverte"
-   },
-   "badges": [],
-   "why": "Score provisoire sur le titre seul — la passe fine (modèle fort) détaillera au prochain passage.",
-   "bars": {},
-   "nouveau": "2026-12-03"
   },
   {
    "title": "Couple de gardiens Poissy (78)",
