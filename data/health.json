@@ -1,57 +1,57 @@
 {
  "madameestservie": {
   "fails": 0,
-  "last_ok": "2026-12-25T20:20+00:00",
+  "last_ok": "2026-12-26T11:22+00:00",
   "last_count": 299
  },
  "morganmallet": {
   "fails": 0,
-  "last_ok": "2026-12-25T20:20+00:00",
+  "last_ok": "2026-12-26T11:22+00:00",
   "last_count": 1
  },
  "laplandstaff": {
-  "fails": 214,
-  "last_ok": "2026-12-25T20:20+00:00",
+  "fails": 215,
+  "last_ok": "2026-12-26T11:22+00:00",
   "last_count": 0
  },
  "skijobs_couk": {
-  "fails": 317,
-  "last_ok": "2026-12-25T20:20+00:00",
+  "fails": 318,
+  "last_ok": "2026-12-26T11:22+00:00",
   "last_count": 0
  },
  "francegardiennage": {
   "fails": 0,
-  "last_ok": "2026-12-25T20:20+00:00",
+  "last_ok": "2026-12-26T11:22+00:00",
   "last_count": 3
  },
  "gestioncamping": {
-  "fails": 317,
-  "last_ok": "2026-12-25T20:20+00:00",
+  "fails": 318,
+  "last_ok": "2026-12-26T11:22+00:00",
   "last_count": 0
  },
  "mailbox": {
-  "fails": 315,
+  "fails": 316,
   "last_err": "secrets MAIL_USER / MAIL_APP_PASSWORD absents"
  },
  "stararctic": {
-  "fails": 315,
+  "fails": 316,
   "last_ok": "2026-12-25T11:52+00:00",
   "last_count": 0,
   "last_err": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
  },
  "hunterchalets": {
-  "fails": 315,
+  "fails": 316,
   "last_ok": "2026-08-26T16:11+00:00",
   "last_count": 0,
   "last_err": "403 Client Error: Forbidden for url: https://hunterchalets.com/ski-season-jobs/"
  },
  "skiworld": {
-  "fails": 311,
-  "last_ok": "2026-12-25T20:20+00:00",
+  "fails": 312,
+  "last_ok": "2026-12-26T11:22+00:00",
   "last_count": 0
  },
  "workingcouples": {
-  "fails": 315,
+  "fails": 316,
   "last_err": "404 Client Error: Not Found for url: https://workingcouples.com/job-openings"
  }
 }
