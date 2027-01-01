@@ -1,10 +1,10 @@
 {
  "meta": {
-  "run_at": "2027-01-01T13:19+00:00",
-  "run_type": "passage automatique — scoring heuristique (clé API absente — scores provisoires)",
+  "run_at": "2027-01-01T21:30+00:00",
+  "run_type": "passage automatique — scoring IA (coarse en lot + fin sur les tops)",
   "examined": 303,
-  "new": 0,
-  "kept": 9,
+  "new": 87,
+  "kept": 25,
   "humans": 4,
   "rejected": 3,
   "calibrage": "v4",
@@ -17,7 +17,14 @@
    "Source muette/cassée : Star Arctic Hotel Saariselkä (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
    "Source muette/cassée : Hunter Chalets Morzine (403 Client Error: Forbidden for url: https://hunterchalets.com/ski-season-jobs/)",
    "Source muette/cassée : Skiworld recruitment (0 résultat)",
-   "Source muette/cassée : WorkingCouples.com (404 Client Error: Not Found for url: https://workingcouples.com/job-openings)"
+   "Source muette/cassée : WorkingCouples.com (404 Client Error: Not Found for url: https://workingcouples.com/job-openings)",
+   "Scoring coarse en échec (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages) — repli heuristique",
+   "Passe fine en échec sur « Couple de gardiens Sud de la France » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)",
+   "Passe fine en échec sur « Couple de gardiens Luberon » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)",
+   "Passe fine en échec sur « Couple de gardiens Ramatuelle & Courchevel » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)",
+   "Passe fine en échec sur « Couple de gardiens Yvelines » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)",
+   "Passe fine en échec sur « Couple de gardiens Sud de la France » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)",
+   "Passe fine en échec sur « Couple de gardiens Brinon sur Sauldre (18) » (401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages)"
   ],
   "consignes": [],
   "feedback_total": 0,
@@ -25,15 +32,15 @@
   "sources_sante": {
    "madameestservie": "ok",
    "morganmallet": "ok",
-   "laplandstaff": "227 échecs",
-   "skijobs_couk": "330 échecs",
+   "laplandstaff": "228 échecs",
+   "skijobs_couk": "331 échecs",
    "francegardiennage": "ok",
-   "gestioncamping": "330 échecs",
-   "mailbox": "328 échecs",
-   "stararctic": "328 échecs",
-   "hunterchalets": "328 échecs",
-   "skiworld": "324 échecs",
-   "workingcouples": "328 échecs"
+   "gestioncamping": "331 échecs",
+   "mailbox": "329 échecs",
+   "stararctic": "329 échecs",
+   "hunterchalets": "329 échecs",
+   "skiworld": "325 échecs",
+   "workingcouples": "329 échecs"
   }
  },
  "offers": [
@@ -135,6 +142,150 @@
    "nouveau": "2026-12-24"
   },
   {
+   "title": "Couple de gardiens Sud de la France",
+   "url": "https://www.madameestservie.net/offre-d-emploi-couple-de-gardiens-sud-de-la-france-852.htm?p=10",
+   "src": "madameestservie",
+   "emitter": "Madame est Servie — couples de gardiens",
+   "geo": "fr",
+   "id": "5fc7faa2c9dbe755",
+   "score": 66,
+   "provisoire": true,
+   "tier": "flow",
+   "cat": [
+    "planque",
+    "couple"
+   ],
+   "canal": "Board",
+   "verif": {
+    "lvl": "listed",
+    "txt": "◌ listée — trouvée au passage automatique, page non ouverte"
+   },
+   "badges": [],
+   "why": "Score provisoire sur le titre seul — la passe fine (modèle fort) détaillera au prochain passage.",
+   "bars": {},
+   "nouveau": "2027-01-01"
+  },
+  {
+   "title": "Couple de gardiens Luberon",
+   "url": "https://www.madameestservie.net/offre-d-emploi-couple-de-gardiens-luberon-4515.htm?p=11",
+   "src": "madameestservie",
+   "emitter": "Madame est Servie — couples de gardiens",
+   "geo": "fr",
+   "id": "9e41c183ee91f7ce",
+   "score": 66,
+   "provisoire": true,
+   "tier": "flow",
+   "cat": [
+    "planque",
+    "couple"
+   ],
+   "canal": "Board",
+   "verif": {
+    "lvl": "listed",
+    "txt": "◌ listée — trouvée au passage automatique, page non ouverte"
+   },
+   "badges": [],
+   "why": "Score provisoire sur le titre seul — la passe fine (modèle fort) détaillera au prochain passage.",
+   "bars": {},
+   "nouveau": "2027-01-01"
+  },
+  {
+   "title": "Couple de gardiens Ramatuelle & Courchevel",
+   "url": "https://www.madameestservie.net/offre-d-emploi-couple-de-gardiens-ramatuelle-&-courchevel-4509.htm?p=13",
+   "src": "madameestservie",
+   "emitter": "Madame est Servie — couples de gardiens",
+   "geo": "fr",
+   "id": "25c68c0406b64dca",
+   "score": 66,
+   "provisoire": true,
+   "tier": "flow",
+   "cat": [
+    "planque",
+    "couple"
+   ],
+   "canal": "Board",
+   "verif": {
+    "lvl": "listed",
+    "txt": "◌ listée — trouvée au passage automatique, page non ouverte"
+   },
+   "badges": [],
+   "why": "Score provisoire sur le titre seul — la passe fine (modèle fort) détaillera au prochain passage.",
+   "bars": {},
+   "nouveau": "2027-01-01"
+  },
+  {
+   "title": "Couple de gardiens Sud de la France",
+   "url": "https://www.madameestservie.net/offre-d-emploi-couple-de-gardiens-sud-de-la-france-4093.htm?p=17",
+   "src": "madameestservie",
+   "emitter": "Madame est Servie — couples de gardiens",
+   "geo": "fr",
+   "id": "504790e221a41b65",
+   "score": 66,
+   "provisoire": true,
+   "tier": "flow",
+   "cat": [
+    "planque",
+    "couple"
+   ],
+   "canal": "Board",
+   "verif": {
+    "lvl": "listed",
+    "txt": "◌ listée — trouvée au passage automatique, page non ouverte"
+   },
+   "badges": [],
+   "why": "Score provisoire sur le titre seul — la passe fine (modèle fort) détaillera au prochain passage.",
+   "bars": {},
+   "nouveau": "2027-01-01"
+  },
+  {
+   "title": "Couple de gardiens Brinon sur Sauldre (18)",
+   "url": "https://www.madameestservie.net/offre-d-emploi-couple-de-gardiens-brinon-sur-sauldre-18-5045.htm?p=21",
+   "src": "madameestservie",
+   "emitter": "Madame est Servie — couples de gardiens",
+   "geo": "fr",
+   "id": "a6d2ed4e7b580101",
+   "score": 66,
+   "provisoire": true,
+   "tier": "flow",
+   "cat": [
+    "planque",
+    "couple"
+   ],
+   "canal": "Board",
+   "verif": {
+    "lvl": "listed",
+    "txt": "◌ listée — trouvée au passage automatique, page non ouverte"
+   },
+   "badges": [],
+   "why": "Score provisoire sur le titre seul — la passe fine (modèle fort) détaillera au prochain passage.",
+   "bars": {},
+   "nouveau": "2027-01-01"
+  },
+  {
+   "title": "Poste de gardiens, idéal pour couple // Possibilité denvisager une personne seule pour assumer la partie gardiennage décrite ci dessous : - Lun, gardien, entr",
+   "url": "https://www.madameestservie.net/offre-d-emploi-gardien-occitanie-5016.htm?p=25",
+   "src": "madameestservie",
+   "emitter": "Madame est Servie — couples de gardiens",
+   "geo": "fr",
+   "id": "64dbe2042ce87ea6",
+   "score": 66,
+   "provisoire": true,
+   "tier": "flow",
+   "cat": [
+    "planque",
+    "couple"
+   ],
+   "canal": "Board",
+   "verif": {
+    "lvl": "listed",
+    "txt": "◌ listée — trouvée au passage automatique, page non ouverte"
+   },
+   "badges": [],
+   "why": "Score provisoire sur le titre seul — la passe fine (modèle fort) détaillera au prochain passage.",
+   "bars": {},
+   "nouveau": "2027-01-01"
+  },
+  {
    "title": "Couple d'employés de maison Île de France",
    "url": "https://www.madameestservie.net/offre-d-emploi-couple-d-employes-de-maison-Ile-de-france-4232.htm?p=168",
    "src": "madameestservie",
@@ -157,6 +308,236 @@
    "why": "Score provisoire sur le titre seul — la passe fine (modèle fort) détaillera au prochain passage.",
    "bars": {},
    "nouveau": "2026-12-12"
+  },
+  {
+   "title": "Pour un couple de particuliers avec 2 enfants de 9 ans et 13 ans sans oublier nos 2 chiens. Nous sommes à la recherche pour notre résidence secondaire à Monfort",
+   "url": "https://www.madameestservie.net/offre-d-emploi-gardien-yvelines-5057.htm?p=18",
+   "src": "madameestservie",
+   "emitter": "Madame est Servie — couples de gardiens",
+   "geo": "fr",
+   "id": "ae8e0c0ceb81a8d5",
+   "score": 54,
+   "provisoire": true,
+   "tier": "flow",
+   "cat": [
+    "couple"
+   ],
+   "canal": "Board",
+   "verif": {
+    "lvl": "listed",
+    "txt": "◌ listée — trouvée au passage automatique, page non ouverte"
+   },
+   "badges": [],
+   "why": "Score provisoire sur le titre seul — la passe fine (modèle fort) détaillera au prochain passage.",
+   "bars": {},
+   "nouveau": "2027-01-01"
+  },
+  {
+   "title": "Couple d'employés de maison Calvados",
+   "url": "https://www.madameestservie.net/offre-d-emploi-couple-d-employes-de-maison-calvados-5054.htm?p=19",
+   "src": "madameestservie",
+   "emitter": "Madame est Servie — couples de gardiens",
+   "geo": "fr",
+   "id": "ee128deb928e2ecb",
+   "score": 54,
+   "provisoire": true,
+   "tier": "flow",
+   "cat": [
+    "couple"
+   ],
+   "canal": "Board",
+   "verif": {
+    "lvl": "listed",
+    "txt": "◌ listée — trouvée au passage automatique, page non ouverte"
+   },
+   "badges": [],
+   "why": "Score provisoire sur le titre seul — la passe fine (modèle fort) détaillera au prochain passage.",
+   "bars": {},
+   "nouveau": "2027-01-01"
+  },
+  {
+   "title": "Couple de régisseurs Alpilles",
+   "url": "https://www.madameestservie.net/offre-d-emploi-couple-de-regisseurs-alpilles-5049.htm?p=20",
+   "src": "madameestservie",
+   "emitter": "Madame est Servie — couples de gardiens",
+   "geo": "fr",
+   "id": "4567343e042ce9ba",
+   "score": 54,
+   "provisoire": true,
+   "tier": "flow",
+   "cat": [
+    "couple"
+   ],
+   "canal": "Board",
+   "verif": {
+    "lvl": "listed",
+    "txt": "◌ listée — trouvée au passage automatique, page non ouverte"
+   },
+   "badges": [],
+   "why": "Score provisoire sur le titre seul — la passe fine (modèle fort) détaillera au prochain passage.",
+   "bars": {},
+   "nouveau": "2027-01-01"
+  },
+  {
+   "title": "Couple d'employés de maison Cannes (06)",
+   "url": "https://www.madameestservie.net/offre-d-emploi-couple-d-employes-de-maison-cannes-06-5030.htm?p=23",
+   "src": "madameestservie",
+   "emitter": "Madame est Servie — couples de gardiens",
+   "geo": "fr",
+   "id": "a6af519e6d737a01",
+   "score": 54,
+   "provisoire": true,
+   "tier": "flow",
+   "cat": [
+    "couple"
+   ],
+   "canal": "Board",
+   "verif": {
+    "lvl": "listed",
+    "txt": "◌ listée — trouvée au passage automatique, page non ouverte"
+   },
+   "badges": [],
+   "why": "Score provisoire sur le titre seul — la passe fine (modèle fort) détaillera au prochain passage.",
+   "bars": {},
+   "nouveau": "2027-01-01"
+  },
+  {
+   "title": "Domestic couple Arcachon bay",
+   "url": "https://www.madameestservie.net/offre-d-emploi-domestic-couple-arcachon-bay-5025.htm?p=24",
+   "src": "madameestservie",
+   "emitter": "Madame est Servie — couples de gardiens",
+   "geo": "fr",
+   "id": "c345a8a494fab59a",
+   "score": 54,
+   "provisoire": true,
+   "tier": "flow",
+   "cat": [
+    "couple"
+   ],
+   "canal": "Board",
+   "verif": {
+    "lvl": "listed",
+    "txt": "◌ listée — trouvée au passage automatique, page non ouverte"
+   },
+   "badges": [],
+   "why": "Score provisoire sur le titre seul — la passe fine (modèle fort) détaillera au prochain passage.",
+   "bars": {},
+   "nouveau": "2027-01-01"
+  },
+  {
+   "title": "Couple de régisseurs Méribel & Ramatuelle",
+   "url": "https://www.madameestservie.net/offre-d-emploi-couple-de-regisseurs-meribel-&-ramatuelle-4445.htm?p=27",
+   "src": "madameestservie",
+   "emitter": "Madame est Servie — couples de gardiens",
+   "geo": "fr",
+   "id": "1917a7a588cde227",
+   "score": 54,
+   "provisoire": true,
+   "tier": "flow",
+   "cat": [
+    "couple"
+   ],
+   "canal": "Board",
+   "verif": {
+    "lvl": "listed",
+    "txt": "◌ listée — trouvée au passage automatique, page non ouverte"
+   },
+   "badges": [],
+   "why": "Score provisoire sur le titre seul — la passe fine (modèle fort) détaillera au prochain passage.",
+   "bars": {},
+   "nouveau": "2027-01-01"
+  },
+  {
+   "title": "Couple d'employés de maison Belgique",
+   "url": "https://www.madameestservie.net/offre-d-emploi-couple-d-employes-de-maison-belgique-4977.htm?p=31",
+   "src": "madameestservie",
+   "emitter": "Madame est Servie — couples de gardiens",
+   "geo": "fr",
+   "id": "296f252b17d84fb8",
+   "score": 54,
+   "provisoire": true,
+   "tier": "flow",
+   "cat": [
+    "couple"
+   ],
+   "canal": "Board",
+   "verif": {
+    "lvl": "listed",
+    "txt": "◌ listée — trouvée au passage automatique, page non ouverte"
+   },
+   "badges": [],
+   "why": "Score provisoire sur le titre seul — la passe fine (modèle fort) détaillera au prochain passage.",
+   "bars": {},
+   "nouveau": "2027-01-01"
+  },
+  {
+   "title": "Couple d'employés de maison Saint-Viâtre (41)",
+   "url": "https://www.madameestservie.net/offre-d-emploi-couple-d-employes-de-maison-saint-viatre-41-4973.htm?p=33",
+   "src": "madameestservie",
+   "emitter": "Madame est Servie — couples de gardiens",
+   "geo": "fr",
+   "id": "f46e3bf1c0b4215e",
+   "score": 54,
+   "provisoire": true,
+   "tier": "flow",
+   "cat": [
+    "couple"
+   ],
+   "canal": "Board",
+   "verif": {
+    "lvl": "listed",
+    "txt": "◌ listée — trouvée au passage automatique, page non ouverte"
+   },
+   "badges": [],
+   "why": "Score provisoire sur le titre seul — la passe fine (modèle fort) détaillera au prochain passage.",
+   "bars": {},
+   "nouveau": "2027-01-01"
+  },
+  {
+   "title": "Domestic couple Vence (06)",
+   "url": "https://www.madameestservie.net/offre-d-emploi-domestic-couple-vence-06-4968.htm?p=35",
+   "src": "madameestservie",
+   "emitter": "Madame est Servie — couples de gardiens",
+   "geo": "fr",
+   "id": "7c2ca432a8df21c6",
+   "score": 54,
+   "provisoire": true,
+   "tier": "flow",
+   "cat": [
+    "couple"
+   ],
+   "canal": "Board",
+   "verif": {
+    "lvl": "listed",
+    "txt": "◌ listée — trouvée au passage automatique, page non ouverte"
+   },
+   "badges": [],
+   "why": "Score provisoire sur le titre seul — la passe fine (modèle fort) détaillera au prochain passage.",
+   "bars": {},
+   "nouveau": "2027-01-01"
+  },
+  {
+   "title": "Couple d'employés de maison Lyon & voyages",
+   "url": "https://www.madameestservie.net/offre-d-emploi-couple-d-employes-de-maison-lyon-&-voyages-3665.htm?p=38",
+   "src": "madameestservie",
+   "emitter": "Madame est Servie — couples de gardiens",
+   "geo": "fr",
+   "id": "7e45ee9d0b04672b",
+   "score": 54,
+   "provisoire": true,
+   "tier": "flow",
+   "cat": [
+    "couple"
+   ],
+   "canal": "Board",
+   "verif": {
+    "lvl": "listed",
+    "txt": "◌ listée — trouvée au passage automatique, page non ouverte"
+   },
+   "badges": [],
+   "why": "Score provisoire sur le titre seul — la passe fine (modèle fort) détaillera au prochain passage.",
+   "bars": {},
+   "nouveau": "2027-01-01"
   },
   {
    "title": "Intendant Auvergne",
