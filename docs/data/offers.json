@@ -1,10 +1,10 @@
 {
  "meta": {
-  "run_at": "2026-12-31T21:08+00:00",
+  "run_at": "2027-01-01T13:19+00:00",
   "run_type": "passage automatique — scoring heuristique (clé API absente — scores provisoires)",
-  "examined": 302,
+  "examined": 303,
   "new": 0,
-  "kept": 12,
+  "kept": 9,
   "humans": 4,
   "rejected": 3,
   "calibrage": "v4",
@@ -14,7 +14,7 @@
    "Source muette/cassée : Lapland Hotels & Safaris (ATS Talentadore) (0 résultat)",
    "Source muette/cassée : Ski-Jobs.co.uk (0 résultat)",
    "Source muette/cassée : Gestion-Camping — gardiens (0 résultat)",
-   "Source muette/cassée : Star Arctic Hotel Saariselkä (0 résultat)",
+   "Source muette/cassée : Star Arctic Hotel Saariselkä (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
    "Source muette/cassée : Hunter Chalets Morzine (403 Client Error: Forbidden for url: https://hunterchalets.com/ski-season-jobs/)",
    "Source muette/cassée : Skiworld recruitment (0 résultat)",
    "Source muette/cassée : WorkingCouples.com (404 Client Error: Not Found for url: https://workingcouples.com/job-openings)"
@@ -24,16 +24,16 @@
   "exclus_invisibles": 0,
   "sources_sante": {
    "madameestservie": "ok",
-   "morganmallet": "1 échecs",
-   "laplandstaff": "226 échecs",
-   "skijobs_couk": "329 échecs",
+   "morganmallet": "ok",
+   "laplandstaff": "227 échecs",
+   "skijobs_couk": "330 échecs",
    "francegardiennage": "ok",
-   "gestioncamping": "329 échecs",
-   "mailbox": "327 échecs",
-   "stararctic": "327 échecs",
-   "hunterchalets": "327 échecs",
-   "skiworld": "323 échecs",
-   "workingcouples": "327 échecs"
+   "gestioncamping": "330 échecs",
+   "mailbox": "328 échecs",
+   "stararctic": "328 échecs",
+   "hunterchalets": "328 échecs",
+   "skiworld": "324 échecs",
+   "workingcouples": "328 échecs"
   }
  },
  "offers": [
@@ -133,75 +133,6 @@
    "why": "Score provisoire sur le titre seul — la passe fine (modèle fort) détaillera au prochain passage.",
    "bars": {},
    "nouveau": "2026-12-24"
-  },
-  {
-   "title": "Couple de régisseurs Alpilles",
-   "url": "https://www.madameestservie.net/offre-d-emploi-couple-de-regisseurs-alpilles-5049.htm?p=5",
-   "src": "madameestservie",
-   "emitter": "Madame est Servie — couples de gardiens",
-   "geo": "fr",
-   "id": "d1c1e7e1665fdd03",
-   "score": 54,
-   "provisoire": true,
-   "tier": "flow",
-   "cat": [
-    "couple"
-   ],
-   "canal": "Board",
-   "verif": {
-    "lvl": "listed",
-    "txt": "◌ listée — trouvée au passage automatique, page non ouverte"
-   },
-   "badges": [],
-   "why": "Score provisoire sur le titre seul — la passe fine (modèle fort) détaillera au prochain passage.",
-   "bars": {},
-   "nouveau": "2026-12-10"
-  },
-  {
-   "title": "Couple d'employés de maison Lyon (69)",
-   "url": "https://www.madameestservie.net/offre-d-emploi-couple-d-employes-de-maison-lyon-69-5029.htm?p=6",
-   "src": "madameestservie",
-   "emitter": "Madame est Servie — couples de gardiens",
-   "geo": "fr",
-   "id": "9474947e22e0c40d",
-   "score": 54,
-   "provisoire": true,
-   "tier": "flow",
-   "cat": [
-    "couple"
-   ],
-   "canal": "Board",
-   "verif": {
-    "lvl": "listed",
-    "txt": "◌ listée — trouvée au passage automatique, page non ouverte"
-   },
-   "badges": [],
-   "why": "Score provisoire sur le titre seul — la passe fine (modèle fort) détaillera au prochain passage.",
-   "bars": {},
-   "nouveau": "2026-12-10"
-  },
-  {
-   "title": "Domestic couple Arcachon bay",
-   "url": "https://www.madameestservie.net/offre-d-emploi-domestic-couple-arcachon-bay-5025.htm?p=10",
-   "src": "madameestservie",
-   "emitter": "Madame est Servie — couples de gardiens",
-   "geo": "fr",
-   "id": "f4a217bb9f0d3b81",
-   "score": 54,
-   "provisoire": true,
-   "tier": "flow",
-   "cat": [
-    "couple"
-   ],
-   "canal": "Board",
-   "verif": {
-    "lvl": "listed",
-    "txt": "◌ listée — trouvée au passage automatique, page non ouverte"
-   },
-   "badges": [],
-   "why": "Score provisoire sur le titre seul — la passe fine (modèle fort) détaillera au prochain passage.",
-   "bars": {},
-   "nouveau": "2026-12-10"
   },
   {
    "title": "Couple d'employés de maison Île de France",
